@@ -1,0 +1,7 @@
+*.o
+*.i
+*.s
+*.dSYM/
+day-001/hello
+day-001/hello2
+day-001/hello3
